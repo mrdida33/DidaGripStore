@@ -1,0 +1,2 @@
+
+[data-submodule=ProductImageMain]:has([data-active-video] .react-dove-controls-wrapper-inner:not(.hide) .react-dove-volume-control-toggle) .ai-compare-image-corner{visibility:hidden}[data-submodule=ProductImageMain]:has([data-active-video] .react-dove-controls-wrapper-inner.hide .react-dove-volume-control-toggle) .ai-compare-image-corner{transition:all .5s ease;transition:var(--dove-transition, all .5s ease);transition-property:visibility;transition-timing-function:step-end}

@@ -1,0 +1,1 @@
+{"code":200,"data":{"umid":"gqBXS83jNTE1bev7BfsceM0yWbukquG5ALS/ihlBaS87VUZZP4bhdwMqoWkEHonCd"}}
